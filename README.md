@@ -1,2 +1,4 @@
 # KeyMo-Emoji-Studio
-Keyboard &amp; Mouse Emoji Studio
+## DE QWERTZ Keyboard &amp; Mouse Emoji Studio  
+
+
