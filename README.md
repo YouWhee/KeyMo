@@ -46,7 +46,12 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 ## Screenshots
 
-|  |  |  |  |  |
+| <img width="1050" height="468" alt="Screenshot_2026-12-22_19-38-25" src="https://github.com/user-attachments/assets/c91138c6-32d4-448e-b0e5-bca70f900804" />
+ | <img width="1049" height="468" alt="Screenshot_2026-12-22_19-38-42" src="https://github.com/user-attachments/assets/6156f5a5-16f2-4fd4-8659-76a97986e621" />
+ | <img width="1050" height="467" alt="Screenshot_2026-12-22_19-39-02" src="https://github.com/user-attachments/assets/f6799418-bf34-4396-9447-cf7e8085c524" />
+ | <img width="1050" height="411" alt="Screenshot_2026-12-22_19-39-46" src="https://github.com/user-attachments/assets/bc47473a-4895-4e6e-9efd-0087929dd917" />
+ | <img width="1051" height="546" alt="Screenshot_2026-12-22_19-40-05" src="https://github.com/user-attachments/assets/a1a667bf-e78f-4dff-b486-89f5f95d2b49" />
+ |
 |:-------- |:--------:|:--------:|:--------:| --------:|
 | A | B | C | D | F |
 
