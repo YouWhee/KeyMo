@@ -33,7 +33,14 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 ### Die Klassiker  
 
+
+<img width="*" height="64" alt="tasten-emoji-1797966924088" src="https://github.com/user-attachments/assets/564e0617-16c7-424f-9b20-09283d922360" />
+
+</br>
+
 <img width="*" height="64" alt="tasten-emoji-1797963940482" src="https://github.com/user-attachments/assets/efe8dd3c-55a0-492c-be2a-36cde9c64229" />
+
+</br>
 
 <img width="*" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" />
 
