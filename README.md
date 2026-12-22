@@ -44,6 +44,15 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 > **Tipp:**  Wenn du eine Folge aus Text und Mausaktionen erstellen möchtest, gib zuerst den Text ein. Das Textfeld ersetzt die aktuelle Auswahl. Anschließend kannst du weitere Elemente ergänzen und per Drag & Drop an die richtige Stelle ziehen.
 
+## Screenshots
+
+|  |  |  |  |  |
+|:-------- |:--------:|:--------:|:--------:| --------:|
+| A | B | C | D | F |
+
+
+
+
 ## Weitere Funktionen
 
 | Funktion | Was du damit machen kannst |
