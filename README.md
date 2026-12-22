@@ -91,3 +91,10 @@ Favoriten und die zuletzt gewählte Sprache werden lokal im Browser gespeichert.
 
 Falls dein Browser den Zugriff auf die Zwischenablage blockiert, kannst du die Grafik als PNG herunterladen und direkt in dein Dokument einfügen.
 
+## AI Disclosure  
+Dieses Repository wurde primär durch Vibe Coding mit ChatGPT (GPT-6.2 Sol) entwickelt.
+
+
+
+
+
