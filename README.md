@@ -22,8 +22,9 @@ Tastenkombinationen und Mausklicks lassen sich schlecht beschreiben. Stell dir v
 
 <img width="*" height="64" alt="tasten-emoji-1797963371118" src="https://github.com/user-attachments/assets/468156bb-4826-4127-b918-e934cceb4fa1" />
 
+</br>
   
-<img width="266" height="64" alt="tasten-emoji-1797966697747" src="https://github.com/user-attachments/assets/d87f6293-86dd-49c0-a72a-23ce2420c41b" />
+<img width="*" height="64" alt="tasten-emoji-1797966697747" src="https://github.com/user-attachments/assets/d87f6293-86dd-49c0-a72a-23ce2420c41b" />
 
 
 Das **Pluszeichen** zeigt, welche Tasten gleichzeitig gedrückt werden. Der **Pfeil** markiert den nächsten Schritt. Die Buchstaben dazwischen werden einfach nacheinander eingegeben.
@@ -32,9 +33,9 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 ### Die Klassiker  
 
-<img width="266" height="64" alt="tasten-emoji-1797963940482" src="https://github.com/user-attachments/assets/efe8dd3c-55a0-492c-be2a-36cde9c64229" />
+<img width="*" height="64" alt="tasten-emoji-1797963940482" src="https://github.com/user-attachments/assets/efe8dd3c-55a0-492c-be2a-36cde9c64229" />
 
-<img width="165" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" />
+<img width="*" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" />
 
 ## ✨ Für wen ist das Studio gedacht?
 
