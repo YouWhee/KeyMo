@@ -1,4 +1,4 @@
-<img width="165" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" /># ⌨️ KeyMo - Keyboard & Mouse Emoji Studio
+# ⌨️ KeyMo - Keyboard & Mouse Emoji Studio
 
 Mit **KeyMo** dem **Keyboard & Mouse Emoji Studio** erstellst du Grafiken für Tastenkombinationen und Mausaktionen direkt im Browser. Du kannst einzelne Tasten, einen Doppelklick oder eine ganze Abfolge von Arbeitsschritten darstellen und das Ergebnis direkt in deine Anleitung einfügen.  
 
@@ -34,6 +34,7 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 <img width="266" height="64" alt="tasten-emoji-1797963940482" src="https://github.com/user-attachments/assets/efe8dd3c-55a0-492c-be2a-36cde9c64229" />
 
+<img width="165" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" />
 
 ## ✨ Für wen ist das Studio gedacht?
 
