@@ -36,19 +36,19 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 <img width="*" height="64" alt="tasten-emoji-1797966924088" src="https://github.com/user-attachments/assets/564e0617-16c7-424f-9b20-09283d922360" /> </br> 
 *Kopieren & Einfügen*
-</br>
+</br></br> 
 
 <img width="*" height="64" alt="tasten-emoji-1797963940482" src="https://github.com/user-attachments/assets/efe8dd3c-55a0-492c-be2a-36cde9c64229" /> </br> 
 *WIN: "Sicherheitsbiildschirm" SAS*
-</br>
+</br></br> 
 
 <img width="*" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" /> </br> 
 *Mehrfachnennung möglich ;)*
-</br>
+</br></br> 
 
 <img width="*" height="64" alt="tasten-emoji-1797967117484" src="https://github.com/user-attachments/assets/c1109597-4722-446a-913c-f6d16d7de6a2" /> </br> 
 *WIN: Taskmanager öffnen*
-
+</br> 
 
 ## ✨ Für wen ist das Studio gedacht?
 
