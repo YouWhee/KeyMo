@@ -44,6 +44,12 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 <img width="*" height="64" alt="tasten-emoji-1797964821707" src="https://github.com/user-attachments/assets/2ee740f6-65ec-4aab-947a-3e36959351ac" />
 
+</br>
+
+<img width="330" height="64" alt="tasten-emoji-1797967117484" src="https://github.com/user-attachments/assets/c1109597-4722-446a-913c-f6d16d7de6a2" />  
+*[WIN: Taskmanager öffnen]*
+
+
 ## ✨ Für wen ist das Studio gedacht?
 
 - **IT-Support und Service Desk** können Antworten auf häufige Fragen mit einer passenden Grafik ergänzen.
