@@ -13,7 +13,7 @@ Das Studio steckt in einer einzigen HTML-Datei und funktioniert auch offline. Du
 🇩🇪 -- deutsche **QWERTZ**-Tastatur  
 🇺🇲 -- amerikanische **QWERTY**-Tastatur
 
-## ❔️ Wann nutzt du KeyMo? 
+## 🔍️ Wann nutzt du KeyMo? 
 
 Viele Anleitungen scheitern an einer Kleinigkeit.  
 Tastenkombinationen und Mausklicks lassen sich schlecht beschreiben. Stell dir vor, du möchtest jemandem erklären, wie man unter Windows die Eingabeaufforderung oder unter Linux das Terminal öffnet. Hier kommt KeyMo ins Spiel!  
