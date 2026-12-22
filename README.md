@@ -46,7 +46,7 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 *Mehrfachnennung möglich ;)*
 </br>
 
-<img width="330" height="64" alt="tasten-emoji-1797967117484" src="https://github.com/user-attachments/assets/c1109597-4722-446a-913c-f6d16d7de6a2" /> </br> 
+<img width="*" height="64" alt="tasten-emoji-1797967117484" src="https://github.com/user-attachments/assets/c1109597-4722-446a-913c-f6d16d7de6a2" /> </br> 
 *WIN: Taskmanager öffnen*
 
 
