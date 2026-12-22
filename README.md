@@ -67,6 +67,16 @@ So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Such
 
 > **Tipp:**  Wenn du eine Folge aus Text und Mausaktionen erstellen möchtest, gib zuerst den Text ein. Das Textfeld ersetzt die aktuelle Auswahl. Anschließend kannst du weitere Elemente ergänzen und per Drag & Drop an die richtige Stelle ziehen.
 
+### Frei wählbare Ausgabegröße
+Vor dem Kopieren legst du fest, wie groß das PNG wird:
+
+`16 × 16` · `24 × 24` · `30 × 30` · `32 × 32` · `48 × 48` · `60 × 60` · `64 × 64` · `100 × 100` · `128 × 128` · `256 × 256` · `512 × 512` · eigene Größe
+
+Die gewählte Größe gilt für einzelne Tasten, einzelne Mäuse, Downloads und ganze Kombinationen. So musst du im Zielsystem nichts mehr skalieren.
+
+**Sonderfall breite Tasten:** `LEERTASTE`, `RÜCKTASTE`, `UMSCHALT` und `FESTSTELL` werden bei kleinen Größen (≤ 64 px) automatisch doppelt so breit exportiert – aus `30 × 30` wird `60 × 30`, aus `32 × 32` wird `64 × 32`. Nur so bleibt das ganze Wort lesbar.
+
+
 ## Screenshots
 
 | Editor | Standardlayout | Umschalt aktiv | Alt Gr aktiv | Maus Editor |
