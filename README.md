@@ -1,4 +1,58 @@
-# KeyMo-Emoji-Studio
-### DE QWERTZ &amp; US QWERTY Keyboard &amp; Mouse Emoji Studio  
+# ⌨️ KeyMo - Keyboard & Mouse Emoji Studio
 
+Mit **KeyMo** dem **Keyboard & Mouse Emoji Studio** erstellst du Grafiken für Tastenkombinationen und Mausaktionen direkt im Browser. Du kannst einzelne Tasten, einen Doppelklick oder eine ganze Abfolge von Arbeitsschritten darstellen und das Ergebnis direkt in deine Anleitung einfügen.
+
+Das Studio steckt in einer einzigen HTML-Datei und funktioniert auch offline. Du brauchst weder eine Installation, einen Account noch einen Webserver.  
+
+### Verfügbare Tastaturlayouts  
+
+🇩🇪 -- deutsche **QWERTZ**-Tastatur  
+🇺🇲 -- amerikanische **QWERTY**-Tastatur
+
+## ❔️ Wann nutzt du KeyMo? 
+
+Viele Anleitungen scheitern an einer Kleinigkeit.  
+Tastenkombinationen und Mausklicks lassen sich schlecht beschreiben. Stell dir vor, du möchtest jemandem erklären, wie man unter Windows die Eingabeaufforderung öffnet. Hier kommt KeyMo ins Spiel!  
+
+### In deiner Anleitung kann das so aussehen.
+
+<kbd>WIN</kbd> + <kbd>R</kbd> → <kbd>C</kbd> <kbd>M</kbd> <kbd>D</kbd> → <kbd>ENTER</kbd>
+
+Das **Pluszeichen** zeigt, welche Tasten gleichzeitig gedrückt werden. Der **Pfeil** markiert den nächsten Schritt. Die Buchstaben dazwischen werden einfach nacheinander eingegeben.
+
+So sehen deine Leser auf einen Blick, was sie tun sollen. Du sparst dir die Suche nach passenden Tastaturbildern oder Stockfotos und musst keine Screenshots zuschneiden.
+
+## ✨ Für wen ist das Studio gedacht?
+
+- **IT-Support und Service Desk** können Antworten auf häufige Fragen mit einer passenden Grafik ergänzen.
+- **Autoren von Anleitungen und Wissensartikeln** können Tastenkombinationen und Mausaktionen über mehrere Dokumente hinweg einheitlich darstellen.
+- **Lehrkräfte und Trainer** können Übungen, Präsentationen und Schulungsunterlagen mit leicht verständlichen Beispielen ergänzen.
+- **Alle** die saubere und übersichtliche Anleitungen lieben. 
+
+## 🚀 In wenigen Schritten zur ersten Grafik
+
+1. Lade die HTML-Datei aus diesem Repository herunter und öffne sie im Browser.
+2. Wähle im Kopfbereich **DE** 🇩🇪 für die deutsche QWERTZ-Tastatur oder **US / EN** 🇺🇲 für die amerikanische QWERTY-Tastatur. Die Sprache der Oberfläche wechselt mit.
+3. Klicke auf die gewünschten Tasten oder Mausaktionen. Jeder Klick ergänzt die Komposition und kopiert das einzelne Symbol als Bild in die Zwischenablage, sofern dein Browser das erlaubt.
+4. Klicke zwischen zwei Eingaben, um zwischen Abstand, Pluszeichen und Pfeil zu wechseln. Der kleine Punkt steht für einen freien Abstand und erscheint in der fertigen Grafik nicht.
+5. Wähle **Als Bild kopieren** für die gesamte Komposition oder speichere sie als **PNG** oder **SVG**.
+
+> **Tipp:**  Wenn du eine Folge aus Text und Mausaktionen erstellen möchtest, gib zuerst den Text ein. Das Textfeld ersetzt die aktuelle Auswahl. Anschließend kannst du weitere Elemente ergänzen und per Drag & Drop an die richtige Stelle ziehen.
+
+## Weitere Funktionen
+
+| Funktion | Was du damit machen kannst |
+| --- | --- |
+| Mausaktionen | Linksklick, Rechtsklick, Doppelklick, Mittelklick, Scrollen nach oben oder unten sowie eine neutrale Maus darstellen |
+| Sortieren | Einzelne Elemente per Drag & Drop oder mit den Pfeiltasten unter dem Symbol verschieben |
+| Favoriten | Häufig genutzte Kombinationen unter einem eigenen Namen speichern und wieder aufrufen |
+| Darstellung | Zwischen hellen und dunklen Tasten wechseln und die Ausgabehöhe von 16 bis 1.024 Pixeln einstellen |
+| PNG | Eine Grafik mit transparentem Hintergrund für E-Mails, Tickets oder Wissensartikel speichern |
+| SVG | Eine skalierbare Vektorgrafik für Präsentationen und gedruckte Anleitungen erstellen |
+
+## Gut zu wissen
+
+Favoriten und die zuletzt gewählte Sprache werden lokal im Browser gespeichert. Sie sind nicht in der HTML-Datei enthalten. Wenn du die Datei verschiebst, umbenennst oder in einem anderen Browser öffnest, stehen dir deine Favoriten möglicherweise nicht zur Verfügung.
+
+Falls dein Browser den Zugriff auf die Zwischenablage blockiert, kannst du die Grafik als PNG herunterladen und direkt in dein Dokument einfügen.
 
